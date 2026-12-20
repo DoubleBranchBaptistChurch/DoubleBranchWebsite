@@ -573,3 +573,19 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   main); Enforce HTTPS when cert issues. Layout uses relative paths, so
   the move from /DoubleBranchWebsite/ to the domain root needs no code
   change. preview:false flip: asked Kevin (rec: once HTTPS works).
+
+## 2026-12-20 — Live stream stopped working
+- Kevin: ~1 week ago (≈Dec 13) children ran on stage during a live
+  stream and YouTube ended it; streaming hasn't worked since; no
+  restriction shown that Kevin can find. Exact error unknown.
+- Likely cause: YouTube's live-stream minors rule (since 2025-07-22,
+  under-16s only with an adult visibly present; "features minors" is a
+  listed reason for live streaming being turned off; YouTube emails
+  the channel owner with appeal steps). Sources: support.google.com
+  answers 2853834 and 2801999, accessed 2026-12-20. Unconfirmed until
+  Kevin checks Studio.
+- Gave checks: church Gmail inbox/spam for YouTube notice; Studio →
+  Settings → Channel → Feature eligibility; Studio → Content → Live →
+  Restrictions column on the cut stream; Go Live control room message;
+  OBS error text. Fallback today: record in OBS, upload after.
+- Suggestion: OBS cover scene for children in shot (backlog Proposed).

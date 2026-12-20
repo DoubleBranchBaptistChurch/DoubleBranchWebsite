@@ -109,6 +109,7 @@ their phase closes.
   email or text thread) where ministry leaders send event updates, so
   events.md doesn't depend on Kevin hearing about things. (Claude,
   2026-10-19)
-- **Live stream to YouTube** — underway ahead of phase (Kevin's
-  priority, 2026-11-15); sound and NDI picture working 2026-12-09.
-  Detail in church/media.md.
+- **Live stream to YouTube** — underway (church/media.md). Stream cut
+  ~2026-12-13 when children ran on stage; unresolved 2026-12-20.
+- **OBS "cover" scene** (logo/slide, one click) for when children come
+  into shot; ~15 min. (Claude, 2026-12-20)
