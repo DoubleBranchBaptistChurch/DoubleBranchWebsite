@@ -3,8 +3,8 @@
 title: Double Branch Baptist Church
 
 # Preview mode shows the yellow "Draft preview" banner and asks search
-# engines not to list the site. Change to false at launch.
-preview: true
+# engines not to list the site. Off (false) since launch, 2026-12-29.
+preview: false
 
 # Files in this folder that are notes, not web pages. Never publish these.
 exclude:
