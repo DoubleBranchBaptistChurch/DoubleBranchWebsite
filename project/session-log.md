@@ -625,3 +625,19 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - Search Console done (Kevin): verified, indexing requested for Home and
   Plan a Visit. About PDF link: "full" removed (approvals-log).
 - Suggestion: QR code to the site for the Jan 3 announcement. Proposed.
+- Kevin: announcement Jan 10, not Jan 3; Danny is already an org owner;
+  no Google Business Profile yet. Took his phone message as his report
+  that calendar, sermons and directions show.
+- Live site at phone size (Pixel 7 emulation): 7 pages, no overflow or
+  broken images; calendar and video frames present, their contents
+  blocked from the session.
+- **Found and fixed:** `map_pin` was dropped from _data/church.yml by
+  accident in 7202b58 (Nov 8, calendar colors), so Directions links
+  searched the address, which Google misplaced in Oct. Restored
+  (75a4c4f, technical-only); all 11 map links use the pin.
+- QR code files made (slide 1920×1080, bulletin, plain PNG/SVG), decode
+  tested, sent to Kevin, not committed.
+- GBP steps given: business.google.com/add, church Gmail, website in
+  place of a phone, adjust pin, video verification (one live take,
+  30+ s: road sign, church sign, unlocking a door; no faces).
+- Suggestion: printed invite cards with the QR code. Proposed.

@@ -63,12 +63,11 @@ their phase closes.
   Kevin (approvals-log)
 - [done] **Launched 2026-12-29**: https://doublebranchbaptist.org
 - [done] Domain bought, Porkbun — Kevin, 2026-12-16
-- [todo] **Google Business Profile** (Kevin agreed 2026-11-28; start
-  now, verification takes days): free, shows in Search and Maps, lets
-  us fix Google's misplaced pin. Create under the church Gmail at
-  business.google.com, 18670 Old Highway 112, pin 35.073058,
-  -94.588978, service times; verify by Google's chosen method
-  (postcard/video). Add website URL at launch — Kevin
+- [doing] **Google Business Profile**: not started as of 2026-12-29;
+  steps given (session-log). Church Gmail, 18670 Old Highway 112, pin
+  35.073058, -94.588978, website, service times; likely video
+  verification, review up to 5 business days — Kevin
+- [done] QR code (slide, bulletin, plain) sent to Kevin, 2026-12-29
 - [done] Repo → DoubleBranchBaptistChurch/DoubleBranchWebsite, Claude
   app installed — Kevin, 2026-12-16.
 - [done] Domain verified under the org (TXT kept permanently) — Kevin,
@@ -94,12 +93,12 @@ their phase closes.
   live" links to /live — Claude, 2026-11-08. Kevin to check it plays
 - [done] Temporary backup maintainer: Danny (Kevin, 2026-12-13);
   HANDOVER.md written same day. Long term: a church admin, if hired
-- [todo] Add Danny on GitHub (owner once the church org exists);
-  walk him through HANDOVER.md — Kevin
+- [done] Danny is a GitHub org owner (Kevin, 2026-12-29)
+- [todo] Walk Danny through HANDOVER.md — Kevin
 
 ## Proposed (not yet agreed)
-- **QR code for Jan 3** (slide / bulletin) to the site; ~10 min.
-  (Claude, 2026-12-29)
+- **Invite cards** with the QR code, service times and address for
+  members to hand out; ~20 min. (Claude, 2026-12-29)
 - **Search-engine "church card" data** — add a hidden block to the
   layout that tells Google, in its own format (schema.org `Church`),
   the name, address, and service times, all read from `_data/`. About

@@ -8,7 +8,7 @@ as knowing [TBD]s: giving, history, BF&M XVI–XVII).
 
 **Live at https://doublebranchbaptist.org since 2026-12-29.** The
 publish gate (root CLAUDE.md) is on. Congregation to be told
-Jan 3, 2027. Left before Phase 3 closes: Google Business Profile,
+Jan 10, 2027. Left before Phase 3 closes: Google Business Profile,
 Facebook link, found by search.
 
 ## Phase 0 — Setup & decisions — DONE (2026-11-08)

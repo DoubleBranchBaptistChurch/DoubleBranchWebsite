@@ -253,3 +253,7 @@ explicit dated note.
 - Kevin called the launch, on leadership's 2026-12-17 approval of the
   whole site as is. Why now: settled before the Jan 3 announcement.
   Reopen: none expected.
+
+## 2026-12-29 — Announcement moved to Sunday Jan 10, 2027
+- Kevin. Supersedes Jan 3 (2026-12-17). Why: not stated. The site itself
+  is already public. Reopen: none expected.
