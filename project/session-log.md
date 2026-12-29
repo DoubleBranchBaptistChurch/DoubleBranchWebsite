@@ -618,3 +618,7 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - Publish gate active from here.
 - Suggestion: Google Search Console under the church Gmail (free, ~10
   min; one Porkbun TXT record) to request indexing. Proposed.
+- Kevin approved the Give wording; About [TBD] note removed without
+  replacement (approvals-log). No [TBD] shows on the site now. Raised:
+  About still calls the PDF "the full statement", but it ends at XV.
+- Search Console: Kevin agreed; steps given in chat.

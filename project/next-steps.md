@@ -8,8 +8,8 @@ approvals-log entry.
 
 1. **Before Sun Jan 3 announcement** — Kevin: open the site on a phone
    (calendar, sermon video, directions); add the link to Facebook and
-   the Google Business Profile (started?). Two [TBD] rewordings
-   proposed 2026-12-29 (session-log), awaiting Kevin's yes.
+   the Google Business Profile (started?). Search Console in progress:
+   Kevin adds Google's TXT at Porkbun, then requests indexing.
 2. Old repo/preview links may linger in the Claude Doc editing guide
    and the weekly check-in task.
 3. **Add Danny** to the DoubleBranchBaptistChurch org as owner.
@@ -21,7 +21,7 @@ approvals-log entry.
 5. Aerial photo: who took it, and OK to use? Share-preview check;
    Google Business Profile started?
 
-Left [TBD] on purpose (Kevin, 2026-12-07): online giving, church
+Open content, no [TBD] shown on the site: online giving, church
 history, BF&M Articles XVI–XVII.
 
 Leadership list (next meeting, date unknown): D3 giving (EIN, bank

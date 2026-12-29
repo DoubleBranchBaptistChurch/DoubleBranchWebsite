@@ -146,3 +146,11 @@ that wasn't relayed.
 - Condition (Kevin): don't re-theme the site to navy/gold; the planned
   "Our logo" note on About is not part of the approval. Handout
   meanings: not stated as approved.
+
+## 2026-12-29 — Give online card; About [TBD] note removed
+- Kevin approved, as designated approver, after seeing the exact text in
+  chat: docs/give.html Online card now reads "Online giving isn't
+  available yet. For now, please give in person or by mail."
+- docs/about.html: Kevin declined the proposed replacement wording and
+  asked for the [TBD] to come off; the BF&M Articles XVI-XVII note was
+  removed, nothing put in its place.
