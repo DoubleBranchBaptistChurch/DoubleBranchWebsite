@@ -22,7 +22,7 @@ their phase closes.
   Plan a Visit (Kevin agreed) — 2026-12-07
 - [done] Aerial building photo on Plan a Visit, and as the link-share
   preview (og:image, share.jpg 1200×630) — Kevin, 2026-12-07.
-  Road sign / entrance / sanctuary shots still welcome
+  More building shots welcome
 - [done] Leader names on About — Nov 8; regrouped 2026-12-05
 - [done] About blurbs, 1–2 sentences, each person's OK. On site:
   all six done (Sam Abbott 2026-12-07)
