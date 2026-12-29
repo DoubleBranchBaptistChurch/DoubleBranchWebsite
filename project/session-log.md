@@ -641,3 +641,10 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   place of a phone, adjust pin, video verification (one live take,
   30+ s: road sign, church sign, unlocking a door; no faces).
 - Suggestion: printed invite cards with the QR code. Proposed.
+- GBP: Kevin will do the on-site verification within a week (by ~Jan 5),
+  maybe on a day the church is empty; may not show by Jan 10.
+- Sent Kevin print files of the approved logo for sticker quotes (color
+  PDF/SVG/PNG, white SVG/PNG; navy #002144, gold #cc862d), made from
+  docs/assets/img/logo*.svg; not committed.
+- Suggestion: for small stickers, use the cross-and-hills mark without
+  the lettering, as "Poteau, Oklahoma" gets too small to read.

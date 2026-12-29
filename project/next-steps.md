@@ -7,8 +7,8 @@ since 2026-12-29. Publish gate is ON: content changes need an
 approvals-log entry.
 
 1. **Before the Sun Jan 10 announcement** (moved from Jan 3) — Kevin:
-   Google Business Profile (steps session-log 2026-12-29; do by ~Jan 2,
-   review takes up to 5 business days); re-tap Get directions on a phone
+   Google Business Profile (steps session-log 2026-12-29; Kevin does
+   the on-site video by ~Jan 5; review takes up to 5 business days); re-tap Get directions on a phone
    (pin fixed 2026-12-29); share the link on Facebook. QR files sent.
    Check around Jan 12 that Google lists the site.
 2. Old repo/preview links may linger in the Claude Doc editing guide
