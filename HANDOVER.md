@@ -27,7 +27,7 @@ Everything else is keeping the information up to date.
 |---|---|---|
 | Church email | doublebranchbaptist@gmail.com | Church leaders hold the login |
 | Website files and hosting | GitHub organization DoubleBranchBaptistChurch, project `DoubleBranchWebsite` | Kevin (owner), church account (owner); Danny to be added |
-| Domain name | Registrar account under the church email (once bought) | Whoever holds the church email |
+| Domain name | Porkbun, connected to the site (live since Dec 29, 2026) | Whoever holds the church email |
 | Events | Google Calendar on the church email | Whoever holds the church email |
 | Sermons and live stream | YouTube, @DoubleBranchBaptist, on the church email | Whoever holds the church email |
 

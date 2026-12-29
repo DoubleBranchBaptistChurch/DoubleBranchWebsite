@@ -248,3 +248,8 @@ explicit dated note.
 - **Launch now; announce to the congregation Sunday Jan 3, 2027** —
   Kevin. Domain connect started 2026-12-17 so DNS/HTTPS settle before
   the announcement. Reopen: none expected.
+
+## 2026-12-29 — Site launched
+- Kevin called the launch, on leadership's 2026-12-17 approval of the
+  whole site as is. Why now: settled before the Jan 3 announcement.
+  Reopen: none expected.

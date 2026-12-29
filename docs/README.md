@@ -1,13 +1,14 @@
 # Website (docs/)
 
-This folder is the church website. GitHub Pages publishes it (once
-turned on, Phase 3). It's called `docs/` only because that's the folder
+This folder is the church website. GitHub Pages publishes it at
+https://doublebranchbaptist.org. It's called `docs/` only because that's the folder
 name GitHub Pages expects.
 
-**Status:** draft. While `preview: true` is set in `_config.yml`, every
-page shows a yellow "Draft preview" banner and asks search engines not
-to list it. Change it to `preview: false` at launch. Anything in a
-yellow dashed box marked `[TBD]` is a fact we're still gathering.
+**Status:** live since December 29, 2026. Any change saved to `main`
+is public within a few minutes, so content changes need approval first.
+Don't delete the `CNAME` file: it ties the site to the church's web
+address. Anything in a yellow dashed box marked `[TBD]` is a fact we're
+still gathering.
 
 ## How it works
 
@@ -26,7 +27,7 @@ in one place, so you change them once:
 | Menu at the top | `_data/nav.yml` |
 | Header, footer, preview banner | `_layouts/default.html` |
 | Photos (leaders, building) | `assets/img/` — about 400 px wide, under 300 KB; no photos of children. Leader photos are round, 96 px, on the About page |
-| Logo (draft, for Dec 13 leadership review) | `assets/img/`: `logo.svg` (full color), `logo-white.svg` (Home), `mark-white.svg` (header), `favicon.svg` + `apple-touch-icon.png` (browser tab, phone bookmark). Traced from the PNG Kevin sent; replace all five if the design changes |
+| Logo | `assets/img/`: `logo.svg` (full color), `logo-white.svg` (Home), `mark-white.svg` (header), `favicon.svg` + `apple-touch-icon.png` (browser tab, phone bookmark). Traced from the PNG Kevin sent; replace all five if the design changes |
 | Colors, fonts, layout | `assets/css/style.css` (colors are at the top) |
 | Preview mode on/off | `_config.yml` |
 

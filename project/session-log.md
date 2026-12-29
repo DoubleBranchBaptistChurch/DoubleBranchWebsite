@@ -605,3 +605,16 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   doublebranchbaptistchurch.github.io (Kevin approved).
 - Suggestion: reword the two highlighted [TBD]s (Give online card,
   About BF&M note) that the public will see at launch. Proposed.
+- Exact rewording proposed. Give: "Online giving isn't available yet.
+  For now, please give in person or by mail." About: "Our copy of the
+  1963 statement ends at Article XV. Articles XVI and XVII will be
+  added." Not answered yet, so not applied.
+- **Launched, same day.** Kevin set the Porkbun records, Pages custom
+  domain and Enforce HTTPS. Claude set `preview: false` (4114d8a).
+  Verified: DNS correct, all 7 pages load over HTTPS with no banner or
+  noindex, www and the old github.io link redirect to the domain, share
+  preview uses the new address. Calendar and video embeds not testable
+  from the session. Session network now also allows the domain and www.
+- Publish gate active from here.
+- Suggestion: Google Search Console under the church Gmail (free, ~10
+  min; one Porkbun TXT record) to request indexing. Proposed.
