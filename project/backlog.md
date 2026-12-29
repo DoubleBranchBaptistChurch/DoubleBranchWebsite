@@ -61,8 +61,8 @@ their phase closes.
 ## Phase 3 — Review & launch
 - [done] Leadership approved the whole site as is, 2026-12-17, per
   Kevin (approvals-log)
-- [todo] Launch: set `preview: false` in docs/_config.yml after
-  leadership approval — Claude
+- [blocked] Launch: set `preview: false` in docs/_config.yml — Claude;
+  waits on the domain (Kevin, since 2026-12-17)
 - [done] Domain bought, Porkbun — Kevin, 2026-12-16
 - [todo] **Google Business Profile** (Kevin agreed 2026-11-28; start
   now, verification takes days): free, shows in Search and Maps, lets
@@ -71,11 +71,11 @@ their phase closes.
   -94.588978, service times; verify by Google's chosen method
   (postcard/video). Add website URL at launch — Kevin
 - [done] Repo → DoubleBranchBaptistChurch/DoubleBranchWebsite, Claude
-  app installed — Kevin, 2026-12-16. Pages settings unchecked by Claude
+  app installed — Kevin, 2026-12-16.
 - [done] Domain verified under the org (TXT kept permanently) — Kevin,
   2026-12-16
-- [todo] Connect domain at launch (steps: session-log 2026-11-17) —
-  Kevin / Claude
+- [todo] Connect domain (steps: next-steps.md); still parked at
+  Porkbun 2026-12-29 — Kevin
 - [todo] Link site from Facebook — whoever runs it
 
 ## Phase 4 — Post-launch
@@ -99,6 +99,8 @@ their phase closes.
   walk him through HANDOVER.md — Kevin
 
 ## Proposed (not yet agreed)
+- **Reword the two public [TBD]s** (Give, About) in plain words; 5 min,
+  needs Kevin's sign-off. (Claude, 2026-12-29)
 - **Search-engine "church card" data** — add a hidden block to the
   layout that tells Google, in its own format (schema.org `Church`),
   the name, address, and service times, all read from `_data/`. About

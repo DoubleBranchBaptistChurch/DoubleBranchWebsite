@@ -589,3 +589,19 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   Restrictions column on the cut stream; Go Live control room message;
   OBS error text. Fallback today: record in OBS, upload after.
 - Suggestion: OBS cover scene for children in shot (backlog Proposed).
+
+## 2026-12-29 — Launch check: domain not connected yet
+- Kevin: launch now and post to the domain. Checked by public DNS:
+  root and www still go to Porkbun parking (pixie.porkbun.com); org
+  verification TXT present; no docs/CNAME on main, so the Pages custom
+  domain is likely unset. github.io preview up (last build Dec 20).
+- Launch build tested on a scratch copy with `preview: false`: banner
+  and noindex gone; 7 pages at 390 and 1200 px, no overflow, no broken
+  internal links, all images have alt. External embeds not tested.
+- `preview: false` held until the domain answers, so search engines
+  don't list the temporary github.io address. GitHub's A/AAAA
+  addresses confirmed by DNS lookup.
+- Session network now allows dns.google and
+  doublebranchbaptistchurch.github.io (Kevin approved).
+- Suggestion: reword the two highlighted [TBD]s (Give online card,
+  About BF&M note) that the public will see at launch. Proposed.

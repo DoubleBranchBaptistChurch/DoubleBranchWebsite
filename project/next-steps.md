@@ -3,14 +3,17 @@
 OVERWRITE — budget 250 words.
 
 **Phase 3 — Review & launch.** Leadership approved the site
-2026-12-17; launch target New Year 2027 (~2 weeks). Live stream runs
+2026-12-17; launch target New Year 2027. Live stream runs
 ahead of phase.
 
-1. **Launch in progress** (from 2026-12-17; congregation told Sun
-   Jan 3, 2027). Kevin: Porkbun records + Pages custom domain (steps
-   session-log 2026-12-17), Enforce HTTPS. Claude: `preview: false`
-   when Kevin says; pull main first (GitHub commits docs/CNAME). Then
-   GBP + Facebook links.
+1. **Connect the domain** (told to congregation Sun Jan 3). Checked
+   2026-12-29: still parked. Kevin, at Porkbun: delete root ALIAS and
+   `*` CNAME (pixie.porkbun.com), keep TXT; add root A
+   185.199.108/109/110/111.153, root AAAA 2606:50c0:8000/8001/8002/8003::153,
+   CNAME www → doublebranchbaptistchurch.github.io. Then repo Settings
+   → Pages → custom domain. Claude then: pull main (GitHub commits
+   docs/CNAME), check DNS, HTTPS, `preview: false`. Then GBP +
+   Facebook links.
 2. Old repo/preview links may linger in the Claude Doc editing guide
    and the weekly check-in task.
 3. **Add Danny** to the DoubleBranchBaptistChurch org as owner.
