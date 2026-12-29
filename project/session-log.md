@@ -622,3 +622,6 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   replacement (approvals-log). No [TBD] shows on the site now. Raised:
   About still calls the PDF "the full statement", but it ends at XV.
 - Search Console: Kevin agreed; steps given in chat.
+- Search Console done (Kevin): verified, indexing requested for Home and
+  Plan a Visit. About PDF link: "full" removed (approvals-log).
+- Suggestion: QR code to the site for the Jan 3 announcement. Proposed.

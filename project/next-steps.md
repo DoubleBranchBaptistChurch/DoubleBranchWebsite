@@ -8,8 +8,8 @@ approvals-log entry.
 
 1. **Before Sun Jan 3 announcement** — Kevin: open the site on a phone
    (calendar, sermon video, directions); add the link to Facebook and
-   the Google Business Profile (started?). Search Console in progress:
-   Kevin adds Google's TXT at Porkbun, then requests indexing.
+   the Google Business Profile (started?). Search Console done
+   2026-12-29; check around Jan 12 that Google lists the site.
 2. Old repo/preview links may linger in the Claude Doc editing guide
    and the weekly check-in task.
 3. **Add Danny** to the DoubleBranchBaptistChurch org as owner.

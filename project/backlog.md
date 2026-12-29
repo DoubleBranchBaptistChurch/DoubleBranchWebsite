@@ -74,8 +74,8 @@ their phase closes.
 - [done] Domain verified under the org (TXT kept permanently) — Kevin,
   2026-12-16
 - [todo] Link site from Facebook — whoever runs it
-- [doing] Google Search Console (Kevin agreed 2026-12-29): church
-  Gmail, Domain property, TXT at Porkbun, request indexing — Kevin
+- [done] Google Search Console set up; indexing requested for Home and
+  Plan a Visit — Kevin, 2026-12-29. Keep Google's TXT at Porkbun
 
 ## Phase 4 — Post-launch
 - [done] Weekly check-in: scheduled task "Weekly website check-in",
@@ -98,6 +98,8 @@ their phase closes.
   walk him through HANDOVER.md — Kevin
 
 ## Proposed (not yet agreed)
+- **QR code for Jan 3** (slide / bulletin) to the site; ~10 min.
+  (Claude, 2026-12-29)
 - **Search-engine "church card" data** — add a hidden block to the
   layout that tells Google, in its own format (schema.org `Church`),
   the name, address, and service times, all read from `_data/`. About

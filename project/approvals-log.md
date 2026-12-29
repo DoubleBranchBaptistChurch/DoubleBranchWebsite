@@ -154,3 +154,8 @@ that wasn't relayed.
 - docs/about.html: Kevin declined the proposed replacement wording and
   asked for the [TBD] to come off; the BF&M Articles XVI-XVII note was
   removed, nothing put in its place.
+
+## 2026-12-29 — About: BF&M link wording
+- Kevin approved, as designated approver: "download the full statement
+  (PDF)" → "download the statement (PDF)" on docs/about.html, since the
+  PDF ends at Article XV.
